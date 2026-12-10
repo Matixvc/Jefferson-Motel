@@ -2,7 +2,18 @@
 
 Responsable: Matías Villalobos, según la entrega académica; confirmar crédito profesional preferido. Referencia artística: Jefferson Motel de GTA: San Andreas. Sin afiliación ni respaldo oficial.
 
-Contribución demostrada: montaje de entorno y pipeline Blender → Unity documentados. Confirmar por recurso modelado, texturas y scripts antes de afirmar autoría total.
+## Contribución personal / Personal contribution
+
+**Matías Villalobos**
+
+- Original modeling of the entire motel environment.
+- Original modeling of all furniture and props.
+- UV mapping and texture baking workflow.
+- Integration of legally obtained free third-party textures.
+- Personal implementation of LOD groups, baked lighting and Occlusion Culling in Unity URP.
+- Environment assembly and technical documentation.
+
+All environment geometry and furniture were modeled by Matías Villalobos, according to his authorship declaration. Third-party textures and supporting resources remain subject to their respective licenses.
 
 | Procedencia | Evidencia | Decisión |
 |---|---|---|
