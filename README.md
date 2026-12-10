@@ -40,4 +40,4 @@ Real project captures and a local case-study preview are prepared privately. The
 
 Original case-study documentation and configuration only. No Blender scene, Unity package, FBX, textures, footage or reference imagery is distributed here. Credits do not replace permission. No blanket open-source license is applied to third-party content.
 
-Local review candidate: no Git repository published, no commits or pushes made.
+This public repository presents the academic project as a documented case study. Original project files remain privately preserved.
