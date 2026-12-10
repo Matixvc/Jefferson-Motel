@@ -1,6 +1,6 @@
 # Plan de publicación
 
-Candidato local; sin git init, commits, push ni remotos. Presupuesto adicional $0 CLP.
+Repositorio público de documentación publicado correctamente en GitHub. Las siguientes fases corresponden a la preparación de contenido multimedia, verificación de permisos e integración en MV Spatial. Presupuesto adicional utilizado: $0 CLP.
 
 1. Resolver contribución y permisos por recurso.
 2. Aprobar capturas reales: habitaciones, baño, planta, props y wireframes limpios.
