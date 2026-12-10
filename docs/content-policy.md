@@ -1,9 +1,53 @@
-# Content boundary / Límite de contenido
+# Content Policy / Política de contenido
 
-This publication candidate currently contains original Markdown documentation and Git configuration only. It contains no copied third-party assets, raw metadata, images, videos, Blender, FBX, GLB or Unity packages.
+## Public repository
 
-La galería y vista previa quedan fuera de esta carpeta porque los permisos de presentación de materiales y otros recursos incorporados no están completos. El enlace al video del propietario no implica certificar sus derechos de audio/imagen.
+This repository contains original project documentation and Git configuration for Jefferson Motel, a completed academic 3D Environment and Technical Art project developed in 2026 by Matías Villalobos — MV Spatial.
 
-Before adding any binary: document ownership, acquisition and applicable license; distinguish permission to display renders from redistribution of extractable source assets. Record approved purpose, author, evidence and approval date. Never treat credit or Git LFS as a substitute for permission.
+The project is an unofficial recreation inspired by Grand Theft Auto: San Andreas and is not affiliated with Rockstar Games.
 
-No open-source license is applied globally. This public repository contains project documentation only. Publication of additional media and source assets remains subject to verification of the applicable rights and permissions.
+## Public content
+
+- Project documentation.
+- Technical breakdown and asset inspection results.
+- Personal contributions and AI assistance disclosure.
+- Credits and resource provenance.
+- Links to professional showcases.
+
+## External showcases
+
+Selected project renders, screenshots and demonstration footage are presented through the following platforms:
+
+- [MV Spatial](https://matixvc.github.io/portafolio-web/)
+- [ArtStation](https://www.artstation.com/artwork/dLQmQX)
+- [YouTube](https://youtu.be/HfhlXWeZFMM)
+
+Display authorization from the author does not replace the applicable third-party licenses. Independent verification of video audio rights remains pending.
+
+## Private and restricted content
+
+The following resources are not distributed through this repository:
+
+- Blender source files.
+- Original third-party materials and textures.
+- Restricted baked texture maps.
+- FBX and GLB source assets.
+- Unity packages and project resources.
+- Original video files.
+- Private resource provenance records.
+
+## Licensing and redistribution
+
+Third-party resources remain subject to their respective licenses.
+
+Permission to display rendered artwork does not automatically grant permission to redistribute extractable assets or source materials.
+
+No global MIT, CC0 or other open-source license is applied to the complete project.
+
+Future publication of additional resources requires verification of ownership, acquisition, applicable licenses and redistribution permissions.
+
+## Author
+
+**Matías Villalobos — MV Spatial**
+
+Academic Project · 2026

@@ -1,15 +1,51 @@
-# Plan de publicación
+# Plan de publicación / Publication Plan
 
-Repositorio público de documentación publicado correctamente en GitHub. Las siguientes fases corresponden a la preparación de contenido multimedia, verificación de permisos e integración en MV Spatial. Presupuesto adicional utilizado: $0 CLP.
+**Proyecto:** Jefferson Motel  
+**Autor:** Matías Villalobos — MV Spatial  
+**Estado:** Proyecto académico completado — 2026  
+**Presupuesto adicional:** $0 CLP
 
-1. Resolver contribución y permisos por recurso.
-2. Aprobar capturas reales: habitaciones, baño, planta, props y wireframes limpios.
-3. Preparar láminas auténticas de UVs/materiales/LOD y evidencia runtime cuando exista.
-4. Verificar YouTube, inserción y derechos de audio/música. Enlazar el video, no subir el master a Git.
-5. Revisar lista exacta de publicación, textos y créditos antes de autorizar subida.
+## Publicación completada
 
-Git LFS no es necesario para esta carpeta de texto ni las capturas pequeñas. Solo añadir rutas de binarios grandes autorizados en una fase posterior. GitHub Free documenta 10 GiB de almacenamiento/transferencia incluidos; mantener presupuesto $0 y revisar uso compartido. Cada nueva versión binaria ocupa su peso completo. [GitHub LFS](https://docs.github.com/en/billing/concepts/product-billing/git-lfs).
+- [x] Preparación de documentación técnica.
+- [x] Publicación del repositorio en GitHub.
+- [x] Documentación de contribuciones personales y asistencia de IA.
+- [x] Selección y preparación de capturas reales.
+- [x] Publicación del video demostrativo en YouTube.
+- [x] Publicación de la galería en ArtStation.
+- [x] Integración de Jefferson Motel en MV Spatial.
+- [x] Optimización de seis imágenes en formato WebP.
+- [x] Despliegue del portafolio mediante GitHub Pages.
 
-Un GLB web sigue condicionado a permisos: es descargable y no evita restricciones. Convertir MetallicSmoothness a canales glTF correctamente y medir peso/carga/calidad antes de afirmar optimización.
+## Plataformas oficiales
 
-MV Spatial: revisar propuesta local, respaldar presentación antigua, preservar URLs, usar imágenes responsive y textos alternativos. Abrir video solo por acción del visitante. No se modifica el sitio en esta entrega.
+| Plataforma | Contenido |
+|---|---|
+| [GitHub](https://github.com/Matixvc/Jefferson-Motel) | Documentación y desglose técnico |
+| [YouTube](https://youtu.be/HfhlXWeZFMM) | Video demostrativo |
+| [ArtStation](https://www.artstation.com/artwork/dLQmQX) | Presentación artística y técnica |
+| [MV Spatial](https://matixvc.github.io/portafolio-web/) | Portafolio profesional integrado |
+
+## Política de distribución
+
+El repositorio público contiene exclusivamente documentación y configuración de Git.
+
+Los archivos fuente de Blender, materiales originales, texturas horneadas, paquetes Unity y recursos sujetos a restricciones permanecen privados.
+
+No se requiere Git LFS para el alcance actual.
+
+La publicación futura de modelos GLB, FBX u otros recursos descargables estará condicionada a la verificación de las licencias correspondientes.
+
+## Validaciones pendientes
+
+- Verificación independiente de los derechos de audio del video.
+- Verificación completa de reproducción e inserción de YouTube.
+- Pruebas interactivas adicionales del portafolio.
+- Mediciones de rendimiento en tiempo real, si se desarrolla una futura versión ejecutable.
+
+Estas validaciones no se presentan como completadas.
+
+---
+
+**Matías Villalobos — MV Spatial**  
+Academic Project · 2026
