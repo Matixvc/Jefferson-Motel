@@ -40,4 +40,4 @@ Las capturas reales y la vista previa están preparadas para revisión privada. 
 
 Solo documentación original del caso de estudio y configuración. No se redistribuyen Blender, paquete Unity, FBX, texturas, videos ni imágenes de referencia. Dar créditos no reemplaza los permisos. No se aplica una licencia abierta global a recursos de terceros.
 
-Candidato local para revisión: ningún repositorio publicado, sin commits ni push.
+Este repositorio público presenta el proyecto académico como un caso de estudio documentado. Los archivos originales del proyecto se conservan de forma privada.
