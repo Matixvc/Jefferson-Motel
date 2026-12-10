@@ -1,0 +1,24 @@
+# Sources and media not cleared for distribution
+/private/
+/review/
+*.blend
+*.blend[0-9]
+*.unitypackage
+*.zip
+*.fbx
+*.glb
+*.mp4
+*.webm
+*.exr
+*.tif
+*.tiff
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Bb]uild/
+**/[Bb]uilds/
+.vs/
+.DS_Store
+Thumbs.db
